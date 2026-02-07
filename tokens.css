@@ -1,0 +1,14 @@
+:root {
+  --color-bg: #dbcfb0;
+  --color-header: #90b494;
+  --color-text-main: #545775;
+  --color-text-muted: #718f94;
+  --color-heading: #1f538a;
+
+  --font-body: "Lato", sans-serif;
+  --font-heading: "Fraunces", serif;
+
+  --space-sm: 0.75rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+}
