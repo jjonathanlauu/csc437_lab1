@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My First Web Page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Hello, I'm a comment -->
+    <img
+      src="images/JonathanLau_Picture.jpg"
+      alt="Jonathan Lau"
+      class="profile-photo"
+      width="250"
+    />
+
+    <main>
+      <h2>About Me</h2>
+
+      <p>
+        Hi! My name is Jonathan Lau and I attend
+        <strong>California Polytechnic State University</strong>.
+      </p>
+
+      <dl class="contact-grid">
+        <dt>Major:</dt>
+        <dd>Computer Science</dd>
+
+        <dt>Year:</dt>
+        <dd>4th Year</dd>
+      </dl>
+
+      <p>Some hobbies of mine are:</p>
+      <ul>
+        <li>Playing sports</li>
+        <li>Watching sports</li>
+        <li>Video games</li>
+      </ul>
+      <form id="contact-form" novalidate>
+        <div>
+          <label for="email">Email address</label>
+          <input type="text" id="email" name="email" required />
+        </div>
+
+        <fieldset>
+          <legend>What best describes you?</legend>
+
+          <label>
+            <input type="checkbox" name="role" value="Professor" />
+            Professor
+          </label>
+
+          <label>
+            <input type="checkbox" name="role" value="Student" />
+            Student
+          </label>
+
+          <label>
+            <input type="checkbox" name="role" value="other" />
+            Other
+          </label>
+        </fieldset>
+
+        <input type="submit" value="Send message" />
+      </form>
+
+      <script type="module" src="./form.mjs"></script>
+    </main>
+
+    <script type="module" src="./header.mjs"></script>
+    <script type="module" src="./test.mjs"></script>
+  </body>
+</html>

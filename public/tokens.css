@@ -1,0 +1,21 @@
+:root {
+  --color-bg: #dbcfb0;
+  --color-header: #90b494;
+  --color-text-main: #545775;
+  --color-text-muted: #718f94;
+  --color-heading: #1f538a;
+
+  --font-body: "Lato", sans-serif;
+  --font-heading: "Fraunces", serif;
+
+  --space-sm: 0.75rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+}
+body.dark-mode {
+  --color-bg: #121212;
+  --color-header: #1e1e1e;
+  --color-text-main: #eaeaea;
+  --color-text-muted: #bbbbbb;
+  --color-heading: #9fc3ff;
+}
